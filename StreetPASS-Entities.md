@@ -50,6 +50,18 @@ it is made using a [`trigger_multiple`](https://developer.valvesoftware.com/wiki
 ![sp_no_ball_zone_setup_1](https://github.com/user-attachments/assets/92db2230-1b45-45c8-9b6a-c67d334176f4)
 ![sp_no_ball_zone_setup_2](https://github.com/user-attachments/assets/5a721c43-bd85-48cf-bb37-cbf078464a1e)
 
+# sp_no_ball_zone_visual
+`sp_no_ball_zone_visual` is a entity that teleports on the `x` and `y` axis to the position where the player was when he came in contact with sp_no_ball_zone trigger
+it can be made using any entity
+
+`sp_no_ball_zone_visual` has 3 outputs:
+* `OnUser1` - crossed by a player of any team
+* `OnUser2` - crossed by a red player
+* `OnUser3` - crossed by a blu player
+
+**[ sp_no_ball_zone_visual entity setup ]** <br>
+![sp_no_ball_zone_visual](https://github.com/user-attachments/assets/33efee00-4bb4-45a7-9e99-f7dd3f581c00)
+
 # sp_attackers_protection
 `sp_attackers_protection` is a entity that teleports defenders that are inside of it to thier spawn when the ball spawns in StreetPASS
 it is made using a [`trigger_multiple`](https://developer.valvesoftware.com/wiki/Trigger_multiple) 
