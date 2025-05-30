@@ -35,11 +35,17 @@ Arguments:
 * splashed (player index) - player that splashed the ball
 * old_ball (team number) - ball's team before splash
 
-# sp_protection_enabled
+# sp_protection_enabled $${\color{red}[UNUSED]}$$
 `sp_protection_enabled` is called when attacker's and defender's protection is enabled.
 
-# sp_protection_disabled
+# sp_protection_disabled $${\color{red}[UNUSED]}$$
 `sp_protection_disabled` is called when attacker's and defender's protection is disabled.
+
+# sp_protection_triggered
+`sp_protection_disabled` is called when attacker's and defender's protections trigger.
+Arguments:
+* team (team number) - team of the protection trigger
+* players_teleported (array) - all players that got teleported out of the trigger
 
 # sp_blast_jump
 `sp_blast_jump` is called when player rocket jumped or sticky jumped.
