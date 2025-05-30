@@ -47,7 +47,7 @@ $${\color{red}[UNUSED]}$$
 `sp_protection_disabled` is called when attacker's and defender's protections trigger.
 Arguments:
 * team (team number) - team of the protection trigger
-* players_teleported (array) - all players that got teleported out of the trigger
+* players_teleported (array) - all players (player index's) that got teleported out of the trigger
 
 # sp_blast_jump
 `sp_blast_jump` is called when player rocket jumped or sticky jumped.
