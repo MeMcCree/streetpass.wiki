@@ -35,10 +35,12 @@ Arguments:
 * splashed (player index) - player that splashed the ball
 * old_ball (team number) - ball's team before splash
 
-# sp_protection_enabled $${\color{red}[UNUSED]}$$
+# sp_protection_enabled
+$${\color{red}[UNUSED]}$$
 `sp_protection_enabled` is called when attacker's and defender's protection is enabled.
 
-# sp_protection_disabled $${\color{red}[UNUSED]}$$
+# sp_protection_disabled
+$${\color{red}[UNUSED]}$$
 `sp_protection_disabled` is called when attacker's and defender's protection is disabled.
 
 # sp_protection_triggered
