@@ -86,7 +86,7 @@ it is made using a [`trigger_multiple`](https://developer.valvesoftware.com/wiki
 `visualizer` is a entity that creates the ring around the goal for the defenders team in StreetPASS
 it is made using a [func_passtime_goal](https://developer.valvesoftware.com/wiki/Func_passtime_goal)
 
-`visualizer` has 0 outputs:
+`visualizer` has 0 outputs
 
 **[ entity setup ]** <br>
 ![visualizer_setup_1](https://github.com/user-attachments/assets/624a11ec-2b19-4816-8f48-965b27663449)
@@ -96,7 +96,7 @@ it is made using a [func_passtime_goal](https://developer.valvesoftware.com/wiki
 `skip` is a entity that allows for a func_passtime_goal to be made without it being interacted with by the gamemode logic in StreetPASS
 <br>it is made using a [func_passtime_goal](https://developer.valvesoftware.com/wiki/Func_passtime_goal)
 
-`skip` has 0 outputs:
+`skip` has 0 outputs
 
 **[ skip entity setup ]** <br>
 ![skip_setup](https://github.com/user-attachments/assets/92aabf3c-8887-4c43-ba17-ee4d95873e04)
