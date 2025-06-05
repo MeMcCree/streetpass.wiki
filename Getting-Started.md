@@ -12,3 +12,7 @@ materials are needed for the hud display, without them you will get a big error 
 ***
 Good way to figure out what works in an sp map is to look at other sp maps, what works there will work on your map as well,<br>
 another way is to look at 4v4 passtime maps, because StreetPASS is preety simular to 4v4 passtime thier map design can work fairly well in an sp map
+
+# Compile Pal Preset
+While using [Compile Pal](https://developer.valvesoftware.com/wiki/Compile_Pal) you can use this preset for compiling StreetPASS maps
+![image](https://github.com/user-attachments/assets/a15d92b2-90cd-4238-aaa6-9e3f3934f97c)
