@@ -66,6 +66,8 @@ it can be made using any entity
 `sp_attackers_protection` is a entity that teleports defenders that are inside of it to thier spawn when the ball spawns in StreetPASS
 it is made using a [`trigger_multiple`](https://developer.valvesoftware.com/wiki/Trigger_multiple) 
 
+📝 Note: protection triggers of the same type must be combined into one entity
+
 `sp_attackers_protection` has 0 outputs
 
 **[ sp_attackers_protection entity setup ]** <br>
@@ -75,6 +77,8 @@ it is made using a [`trigger_multiple`](https://developer.valvesoftware.com/wiki
 # sp_defenders_protection
 `sp_defenders_protection` is a entity that teleports attackers that are inside of it to thier spawn when the ball spawns in StreetPASS
 it is made using a [`trigger_multiple`](https://developer.valvesoftware.com/wiki/Trigger_multiple) 
+
+📝 Note: protection triggers of the same type must be combined into one entity
 
 `sp_defenders_protection` has 0 outputs
 
